@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="chrome=1,IE=edge" />
+	<title>mo_300x250_scratch</title>
+	<style>
+		html {
+			height:100%;
+		}
+		body {
+			background-color:#FFF;
+			margin:0;
+			height:100%;
+		}
+	</style>
+	<!-- copy these lines to your document head: -->
+
+	<meta name="viewport" content="user-scalable=yes, width=300" />
+	<link href='https://fonts.googleapis.com/css?family=Montserrat:700&subset=latin,cyrillic' rel='stylesheet' type='text/css'>
+	<link href='https://fonts.googleapis.com/css?family=Montserrat:500&subset=latin,cyrillic' rel='stylesheet' type='text/css'>
+	<script type="text/javascript" src="mo_300x250_scratch.hyperesources/scratch.min.js"></script>
+	
+	<script src="mo_300x250_scratch.hyperesources/scratch.min.js"></script> 
+	
+	<script>
+	
+	window.click = function() {
+		window.open("","_blank");
+	}
+	
+	//switch scenes on completion
+	//1 means yes 0 means no
+	var SwitchScenes = 1;
+	
+	
+	
+	
+	//-------ignore------\\
+	var itsLoaded=0
+	function myCallback(hypeDocument, element, event) {
+		window.myhypedocument = hypeDocument;
+		itsLoaded=1
+		myDoc=hypeDocument  
+	}
+	function callback(d) {
+		if(itsLoaded!=0){ 
+			if(SwitchScenes==1){
+			myDoc.showNextScene(myDoc.kSceneTransitionInstant, 0)
+			}
+		}
+	}
+	if("HYPE_eventListeners" in window === false) {
+		window.HYPE_eventListeners = Array();	
+	}
+	window.HYPE_eventListeners.push({"type":"HypeDocumentLoad", "callback":myCallback});
+	</script>
+ 
+
+	<!-- end copy -->
+  </head>
+  <body>
+	<!-- copy these lines to your document: -->
+
+	<div id="mo300x250scratch_hype_container" class="HYPE_document" style="margin:auto;position:relative;width:300px;height:250px;overflow:hidden;">
+		<script type="text/javascript" charset="utf-8" src="mo_300x250_scratch.hyperesources/mo300x250scratch_hype_generated_script.js?92782"></script>
+	</div>
+
+	<!-- end copy -->
+	
+
+
+	<!-- text content for search engines: -->
+
+	<div style="display:none" aria-hidden=true>
+
+		<div>0+
+</div>
+		<div>ДОВЕРЬТЕ КОММУНИКАЦИИ БИЗНЕСА</div>
+		<div>НАДËЖНОМУ ПАРТНЕРУ</div>
+		<div>Реклама. ООО "Манго Телеком", ИНН 7709501144. ОГРН 1037739829027. РФ, 117420, г. Москва, ул.Профсоюзная, д. 57, помещ. 1/П www.mango-office.ru.</div>
+		<div>ОТДАЙТЕ ПАС!</div>
+
+	</div>
+
+	<!-- end text content: -->
+
+  </body>
+</html>
